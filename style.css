@@ -1,0 +1,181 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial;
+background:#0f172a;
+color:white;
+line-height:1.6;
+}
+
+
+/* HERO */
+
+.hero{
+text-align:center;
+padding:100px 20px;
+background:radial-gradient(circle,#1a1a2e,#020617);
+}
+
+.hero h1{
+font-size:52px;
+
+background:linear-gradient(90deg,#22c55e,#a855f7);
+-webkit-background-clip:text;
+background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.tagline{
+font-size:20px;
+color:#22c55e;
+margin-bottom:20px;
+}
+
+.contact p{
+margin:4px 0;
+}
+
+.contact a{
+color:#a855f7;
+text-decoration:none;
+}
+
+
+
+/* BUTTON */
+
+.btn-outline{
+border:2px solid #22c55e;
+padding:10px 20px;
+border-radius:6px;
+color:#22c55e;
+text-decoration:none;
+transition:0.2s;
+}
+
+.btn-outline:hover{
+background:#22c55e;
+color:black;
+}
+
+
+
+/* SECTIONS */
+
+section{
+max-width:1000px;
+margin:auto;
+padding:50px 20px;
+}
+
+h2{
+border-bottom:2px solid #a855f7;
+padding-bottom:8px;
+margin-bottom:25px;
+}
+
+
+
+/* SKILLS */
+
+.skills{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+}
+
+.skills div{
+background:#1e293b;
+padding:18px;
+border-radius:10px;
+text-align:center;
+transition:0.3s;
+}
+
+.skills div:hover{
+background:#22c55e;
+color:black;
+transform:scale(1.07);
+box-shadow:0 0 15px rgba(34,197,94,0.6);
+}
+
+
+
+/* PROJECT GRID */
+
+.project-grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:25px;
+}
+
+.project{
+background:#1e293b;
+padding:25px;
+border-radius:12px;
+border:1px solid transparent;
+transition:all 0.3s ease;
+}
+
+.project:hover{
+transform:translateY(-6px) scale(1.02);
+box-shadow:0 0 25px rgba(168,85,247,0.7);
+border:1px solid #a855f7;
+}
+
+.project a{
+display:inline-block;
+margin-top:10px;
+background:#22c55e;
+color:black;
+padding:8px 16px;
+border-radius:6px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.project a:hover{
+background:#16a34a;
+}
+
+
+
+/* CARD */
+
+.card{
+background:#1e293b;
+padding:20px;
+border-radius:10px;
+margin-top:20px;
+}
+
+
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:25px;
+background:#020617;
+margin-top:40px;
+}
+
+
+
+/* RESPONSIVE */
+
+@media (max-width:768px){
+
+.project-grid{
+grid-template-columns:1fr;
+}
+
+.skills{
+grid-template-columns:repeat(2,1fr);
+}
+
+}
